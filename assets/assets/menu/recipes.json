@@ -1,0 +1,3790 @@
+{
+  "source": {
+    "file": "Recipes JPR-328758d6-3fc5afd8.pdf",
+    "brand": "JBR",
+    "pages": 8,
+    "extracted_from": "page images (layout read), English and Arabic columns",
+    "printed_digit_note": "English quantities print 0 as letter o/O; quantity fields hold the intended numbers, printed_en keeps the raw text."
+  },
+  "counts": {
+    "recipes": 67,
+    "ingredient_lines": 270,
+    "by_category": {
+      "Espresso drinks": 30,
+      "Matcha": 17,
+      "Frappe non coffee": 8,
+      "Ice tea": 6,
+      "Mojito": 6
+    },
+    "distinct_drinks": 43,
+    "source_issues": 44
+  },
+  "recipes": [
+    {
+      "recipe_id": "C01",
+      "category": "Espresso drinks",
+      "page": 1,
+      "arabic_name": "اسبريسو",
+      "english_name": "espresso",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو",
+      "ingredient_string_en": "18g powder espresso",
+      "ingredient_count": 1,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g powder espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C02",
+      "category": "Espresso drinks",
+      "page": 1,
+      "arabic_name": "امريكانو",
+      "english_name": "americano",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ٢٠٠ ملي ماء ساخن",
+      "ingredient_string_en": "18g  espresso - 2OOg hot water",
+      "ingredient_count": 2,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g  espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "hot water",
+          "quantity": 200,
+          "unit": "ml",
+          "printed_en": "2OOg hot water",
+          "printed_ar": "٢٠٠ ملي ماء ساخن",
+          "note": "EN prints g; AR says ml"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C03",
+      "category": "Espresso drinks",
+      "page": 1,
+      "arabic_name": "امريكانو",
+      "english_name": "americano",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ٢٠٠ جرام ثلج – ١٠٠ ملي ماء بارد",
+      "ingredient_string_en": "18g espresso - 2oog ice - 1oog cold water",
+      "ingredient_count": 3,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "cold water",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog cold water",
+          "printed_ar": "١٠٠ ملي ماء بارد",
+          "note": "EN prints g; AR says ml"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C04",
+      "category": "Espresso drinks",
+      "page": 1,
+      "arabic_name": "لاتيه",
+      "english_name": "latte",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ٣٣٠ ملي حليب",
+      "ingredient_string_en": "18g espresso - 33og milk",
+      "ingredient_count": 2,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 330,
+          "unit": "ml",
+          "printed_en": "33og milk",
+          "printed_ar": "٣٣٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C05",
+      "category": "Espresso drinks",
+      "page": 1,
+      "arabic_name": "لاتيه",
+      "english_name": "latte",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ١٨٠ جرام ثلج – ١٨٠ ملي حليب",
+      "ingredient_string_en": "18g espresso - 18Og ice - 18Og milk",
+      "ingredient_count": 3,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "ice",
+          "quantity": 180,
+          "unit": "g",
+          "printed_en": "18Og ice",
+          "printed_ar": "١٨٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 180,
+          "unit": "ml",
+          "printed_en": "18Og milk",
+          "printed_ar": "١٨٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C06",
+      "category": "Espresso drinks",
+      "page": 1,
+      "arabic_name": "لاتيه",
+      "english_name": "latte",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو - ٢٠٠ جرام ثلج – ١٠٠ ملي حليب – ٣٠ جرام بودر فرابيه",
+      "ingredient_string_en": "18g espresso - 2oog ice - 1oog milk - 3og frappe",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog milk",
+          "printed_ar": "١٠٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C07",
+      "category": "Espresso drinks",
+      "page": 1,
+      "arabic_name": "فلات وايت",
+      "english_name": "flat white",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ١٨٠ ملي حليب",
+      "ingredient_string_en": "18g espresso - 18og milk",
+      "ingredient_count": 2,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 180,
+          "unit": "ml",
+          "printed_en": "18og milk",
+          "printed_ar": "١٨٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C08",
+      "category": "Espresso drinks",
+      "page": 1,
+      "arabic_name": "موكا",
+      "english_name": "mocha",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو - ٣٣٠ ملي حليب – ٣٠ جرام صوص شيكولاته",
+      "ingredient_string_en": "18g espresso - 33og milk - 3og chocolate sauce",
+      "ingredient_count": 3,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 330,
+          "unit": "ml",
+          "printed_en": "33og milk",
+          "printed_ar": "٣٣٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "chocolate sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og chocolate sauce",
+          "printed_ar": "٣٠ جرام صوص شيكولاته",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C09",
+      "category": "Espresso drinks",
+      "page": 1,
+      "arabic_name": "موكا",
+      "english_name": "mocha",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو - ١٥٠ ملي حليب – ٣٠ جرام صوص شيكولاته – ١٨٠ جرام ثلج",
+      "ingredient_string_en": "18g espresso - 15Og milk - 3og chocolate sauce - 18Og ice",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15Og milk",
+          "printed_ar": "١٥٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "chocolate sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og chocolate sauce",
+          "printed_ar": "٣٠ جرام صوص شيكولاته",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "ice",
+          "quantity": 180,
+          "unit": "g",
+          "printed_en": "18Og ice",
+          "printed_ar": "١٨٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C10",
+      "category": "Espresso drinks",
+      "page": 1,
+      "arabic_name": "موكا",
+      "english_name": "mocha",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو - ٢٠٠ جرام ثلج – ١٠٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٣٠ جرام صوص شيكولاته",
+      "ingredient_string_en": "18g espresso - 2oog ice - 1oog milk - 3og frappe - 3og chocolate sauce",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog milk",
+          "printed_ar": "١٠٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 5,
+          "name_en": "chocolate sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og chocolate sauce",
+          "printed_ar": "٣٠ جرام صوص شيكولاته",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C11",
+      "category": "Espresso drinks",
+      "page": 1,
+      "arabic_name": "سبانيش لاتيه",
+      "english_name": "spanish latte",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ٣٣٠ ملي حليب – ٤٥ جرام حليب مكثف",
+      "ingredient_string_en": "18g espresso - 33og milk -45g spanish sauce",
+      "ingredient_count": 3,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 330,
+          "unit": "ml",
+          "printed_en": "33og milk",
+          "printed_ar": "٣٣٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "spanish sauce",
+          "quantity": 45,
+          "unit": "g",
+          "printed_en": "45g spanish sauce",
+          "printed_ar": "٤٥ جرام حليب مكثف",
+          "note": "AR says condensed milk"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C12",
+      "category": "Espresso drinks",
+      "page": 1,
+      "arabic_name": "سبانيش لاتيه",
+      "english_name": "spanish latte",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ١٥٠ ملي حليب – ٤٥ جرام حليب مكثف - ١٨٠ جرام ثلج",
+      "ingredient_string_en": "18g espresso - 15og milk - 45g spanish sauce - 18Og ice",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15og milk",
+          "printed_ar": "١٥٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "spanish sauce",
+          "quantity": 45,
+          "unit": "g",
+          "printed_en": "45g spanish sauce",
+          "printed_ar": "٤٥ جرام حليب مكثف",
+          "note": "AR says condensed milk"
+        },
+        {
+          "line": 4,
+          "name_en": "ice",
+          "quantity": 180,
+          "unit": "g",
+          "printed_en": "18Og ice",
+          "printed_ar": "١٨٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C13",
+      "category": "Espresso drinks",
+      "page": 2,
+      "arabic_name": "سبانيش لاتيه",
+      "english_name": "spanish latte",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ٢٠٠ جرام ثلج – ١٠٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٤٥ جرام حليب مكثف",
+      "ingredient_string_en": "18g espresso - 2oog ice - 1oog milk - 3og frappe - 45g spanish sauce",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog milk",
+          "printed_ar": "١٠٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 5,
+          "name_en": "spanish sauce",
+          "quantity": 45,
+          "unit": "g",
+          "printed_en": "45g spanish sauce",
+          "printed_ar": "٤٥ جرام حليب مكثف",
+          "note": "AR says condensed milk"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C14",
+      "category": "Espresso drinks",
+      "page": 2,
+      "arabic_name": "روستد كراميل",
+      "english_name": "roasted caramel",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ٣٣٠ ملي حليب – ١٠ جرام صوص لوز محمص - ١٠ جرام صوص كراميل",
+      "ingredient_string_en": "18g espresso - 33og milk -1og rosted almond syrup - 1o g caramel syrup",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 330,
+          "unit": "ml",
+          "printed_en": "33og milk",
+          "printed_ar": "٣٣٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "rosted almond syrup",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og rosted almond syrup",
+          "printed_ar": "١٠ جرام صوص لوز محمص",
+          "note": "EN typo 'rosted'; AR says sauce"
+        },
+        {
+          "line": 4,
+          "name_en": "caramel syrup",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1o g caramel syrup",
+          "printed_ar": "١٠ جرام صوص كراميل",
+          "note": "EN splits '1o g'; AR says sauce"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C15",
+      "category": "Espresso drinks",
+      "page": 2,
+      "arabic_name": "روستد كراميل",
+      "english_name": "roasted caramel",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ١٥٠ ملي حليب – ١٨٠ جرام ثلج – ١٠ جرام صوص لوز محمص – ١٠ جرام صوص كراميل",
+      "ingredient_string_en": "18g espresso - 15og milk - 18og ice -1og rosted almond syrup - 1o g caramel syrup",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15og milk",
+          "printed_ar": "١٥٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 180,
+          "unit": "g",
+          "printed_en": "18og ice",
+          "printed_ar": "١٨٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "rosted almond syrup",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og rosted almond syrup",
+          "printed_ar": "١٠ جرام صوص لوز محمص",
+          "note": "EN typo 'rosted'; AR says sauce"
+        },
+        {
+          "line": 5,
+          "name_en": "caramel syrup",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1o g caramel syrup",
+          "printed_ar": "١٠ جرام صوص كراميل",
+          "note": "EN splits '1o g'; AR says sauce"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C16",
+      "category": "Espresso drinks",
+      "page": 2,
+      "arabic_name": "كراميل ميكاتو",
+      "english_name": "caramel macchiato",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ٣٣٠ ملي حليب – ١٠ جرام صوص كراميل – ٣٠ جرام سيرب فانيليا",
+      "ingredient_string_en": "18g espresso - 33og milk - 1og caramel sauce - 3og cermy vanilla sauce",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 330,
+          "unit": "ml",
+          "printed_en": "33og milk",
+          "printed_ar": "٣٣٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "caramel sauce",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og caramel sauce",
+          "printed_ar": "١٠ جرام صوص كراميل",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "cermy vanilla sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og cermy vanilla sauce",
+          "printed_ar": "٣٠ جرام سيرب فانيليا",
+          "note": "EN typo 'cermy'; AR says vanilla syrup"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C17",
+      "category": "Espresso drinks",
+      "page": 2,
+      "arabic_name": "كراميل ميكاتو",
+      "english_name": "caramel macchiato",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ١٠٠ ملي حليب – ٢٠٠ جرام ثلج – ١٠ جرام صوص كراميل – ٣٠ درام سيرب فانيليا",
+      "ingredient_string_en": "18g espresso - 1oog milk -2oog ice - 1og caramel sauce - 3og cermy vanilla sauce",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog milk",
+          "printed_ar": "١٠٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "caramel sauce",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og caramel sauce",
+          "printed_ar": "١٠ جرام صوص كراميل",
+          "note": ""
+        },
+        {
+          "line": 5,
+          "name_en": "cermy vanilla sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og cermy vanilla sauce",
+          "printed_ar": "٣٠ درام سيرب فانيليا",
+          "note": "AR unit reads 'dram', not gram; EN typo 'cermy'"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C18",
+      "category": "Espresso drinks",
+      "page": 2,
+      "arabic_name": "مكياتو",
+      "english_name": "micciato",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو - ٢٠ ملي حليب",
+      "ingredient_string_en": "18g espresso - 2og milk",
+      "ingredient_count": 2,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 20,
+          "unit": "ml",
+          "printed_en": "2og milk",
+          "printed_ar": "٢٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C19",
+      "category": "Espresso drinks",
+      "page": 2,
+      "arabic_name": "كابتشينو",
+      "english_name": "cappuccino",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو - ٢٨٠ ملي حليب",
+      "ingredient_string_en": "18g espresso - 28og milk",
+      "ingredient_count": 2,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 280,
+          "unit": "ml",
+          "printed_en": "28og milk",
+          "printed_ar": "٢٨٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C20",
+      "category": "Espresso drinks",
+      "page": 2,
+      "arabic_name": "شاي كرك",
+      "english_name": "spiced chai",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣٠ جرام سيرب شاي كرك – ٢٨٠ ملي حليب",
+      "ingredient_string_en": "3Og spiced chai syrup - 28og milk",
+      "ingredient_count": 2,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "spiced chai syrup",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3Og spiced chai syrup",
+          "printed_ar": "٣٠ جرام سيرب شاي كرك",
+          "note": "EN prints capital O"
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 280,
+          "unit": "ml",
+          "printed_en": "28og milk",
+          "printed_ar": "٢٨٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C21",
+      "category": "Espresso drinks",
+      "page": 2,
+      "arabic_name": "سولتد كراميل",
+      "english_name": "salted caramel",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ٣٣٠ ملي حليب – ٢٠ جرام سيرب سولتد كراميل",
+      "ingredient_string_en": "18g espresso - 33og milk - 2og salted caramel syrup",
+      "ingredient_count": 3,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 330,
+          "unit": "ml",
+          "printed_en": "33og milk",
+          "printed_ar": "٣٣٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "salted caramel syrup",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og salted caramel syrup",
+          "printed_ar": "٢٠ جرام سيرب سولتد كراميل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C22",
+      "category": "Espresso drinks",
+      "page": 3,
+      "arabic_name": "سولتد كراميل",
+      "english_name": "salted caramel",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ١٥٠ ملي حليب – ٢٠ جرام سيرب سولتد كراميل – ١٨٠ جرام ثلج",
+      "ingredient_string_en": "18g espresso - 15og milk -2og salted caramel syrup - 18og ice",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15og milk",
+          "printed_ar": "١٥٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "salted caramel syrup",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og salted caramel syrup",
+          "printed_ar": "٢٠ جرام سيرب سولتد كراميل",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "ice",
+          "quantity": 180,
+          "unit": "g",
+          "printed_en": "18og ice",
+          "printed_ar": "١٨٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C23",
+      "category": "Espresso drinks",
+      "page": 3,
+      "arabic_name": "سولتد كراميل",
+      "english_name": "salted caramel",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ٢٠٠ ملي ثلج – ١٠٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٢٠ جرام سيرب سولتد كراميل",
+      "ingredient_string_en": "18g espresso - 2oog ice - 1oog milk - 3og frappe - 2og salted caramel syrup",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ ملي ثلج",
+          "note": "AR prints ml for ice here"
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog milk",
+          "printed_ar": "١٠٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 5,
+          "name_en": "salted caramel syrup",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og salted caramel syrup",
+          "printed_ar": "٢٠ جرام سيرب سولتد كراميل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C24",
+      "category": "Espresso drinks",
+      "page": 3,
+      "arabic_name": "لاتيه باتر سكوتش",
+      "english_name": "butterscotch latte",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ٣٣٠ ملي حليب – ٣٠ جرام صوص باتر سكوتش",
+      "ingredient_string_en": "18g espresso - 33og milk - 3og butterscotch sauce",
+      "ingredient_count": 3,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 330,
+          "unit": "ml",
+          "printed_en": "33og milk",
+          "printed_ar": "٣٣٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "butterscotch sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og butterscotch sauce",
+          "printed_ar": "٣٠ جرام صوص باتر سكوتش",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C25",
+      "category": "Espresso drinks",
+      "page": 3,
+      "arabic_name": "لاتيه باتر سكوتش",
+      "english_name": "butterscotch latte",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ١٠٠ ملي حليب – ٣٠جرام صوص باتر سكوتش – ٢٠٠ جرام ثلج",
+      "ingredient_string_en": "18g espresso - 1oog milk - 3og butterscotch sauce - 2oog ice",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog milk",
+          "printed_ar": "١٠٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "butterscotch sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og butterscotch sauce",
+          "printed_ar": "٣٠جرام صوص باتر سكوتش",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C26",
+      "category": "Espresso drinks",
+      "page": 3,
+      "arabic_name": "لاتيه باتر سكوتش",
+      "english_name": "butterscotch latte",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ١٨٠ جرام ثلج – ١٥٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٣٠ جرام صوص باتر سكوتش",
+      "ingredient_string_en": "18g espresso - 18og ice - 15og milk - 3og frappe - 3og butterscotch sauce",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "ice",
+          "quantity": 180,
+          "unit": "g",
+          "printed_en": "18og ice",
+          "printed_ar": "١٨٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15og milk",
+          "printed_ar": "١٥٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 5,
+          "name_en": "butterscotch sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og butterscotch sauce",
+          "printed_ar": "٣٠ جرام صوص باتر سكوتش",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C27",
+      "category": "Espresso drinks",
+      "page": 3,
+      "arabic_name": "لاتيه بستاشيو",
+      "english_name": "pistachio latte",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ٣٣٠ ملي حليب – ٤٥ جرام صوص بستاشيو",
+      "ingredient_string_en": "18g espresso - 33og milk - 45g pistachio sauce",
+      "ingredient_count": 3,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 330,
+          "unit": "ml",
+          "printed_en": "33og milk",
+          "printed_ar": "٣٣٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "pistachio sauce",
+          "quantity": 45,
+          "unit": "g",
+          "printed_en": "45g pistachio sauce",
+          "printed_ar": "٤٥ جرام صوص بستاشيو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "C28",
+      "category": "Espresso drinks",
+      "page": 3,
+      "arabic_name": "لاتيه بستاشيو",
+      "english_name": "pistachio latte",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ١٥٠ ملي حليب – ٤٥ جرام صوص بستاشيو – ١٨٠ جرام ايس",
+      "ingredient_string_en": "18g espresso - 15og milk - 45g pistachio sauce - 18Og ice",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15og milk",
+          "printed_ar": "١٥٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "pistachio sauce",
+          "quantity": 45,
+          "unit": "g",
+          "printed_en": "45g pistachio sauce",
+          "printed_ar": "٤٥ جرام صوص بستاشيو",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "ice",
+          "quantity": 180,
+          "unit": "g",
+          "printed_en": "18Og ice",
+          "printed_ar": "١٨٠ جرام ايس",
+          "note": "AR writes the word for ice in English letters"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C29",
+      "category": "Espresso drinks",
+      "page": 3,
+      "arabic_name": "لاتيه بستاشيو",
+      "english_name": "pistachio latte",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٨ جرام اسبريسو – ٢٠٠ جرام ثلج – ١٠٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٤٥ جرام بستاشيو",
+      "ingredient_string_en": "18g espresso - 2oog ice - 1oog milk - 3og frappe - 45g pistachio sauce",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "espresso",
+          "quantity": 18,
+          "unit": "g",
+          "printed_en": "18g espresso",
+          "printed_ar": "١٨ جرام اسبريسو",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog milk",
+          "printed_ar": "١٠٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 5,
+          "name_en": "pistachio sauce",
+          "quantity": 45,
+          "unit": "g",
+          "printed_en": "45g pistachio sauce",
+          "printed_ar": "٤٥ جرام بستاشيو",
+          "note": "AR omits the word for sauce"
+        }
+      ]
+    },
+    {
+      "recipe_id": "C30",
+      "category": "Espresso drinks",
+      "page": 3,
+      "arabic_name": "قهوة تركي",
+      "english_name": "turkish coffee",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٥ جرام بن قهوة تركي",
+      "ingredient_string_en": "15g turkish coffe powder",
+      "ingredient_count": 1,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "turkish coffee powder",
+          "quantity": 15,
+          "unit": "g",
+          "printed_en": "15g turkish coffe powder",
+          "printed_ar": "١٥ جرام بن قهوة تركي",
+          "note": "EN typo 'coffe'; AR says coffee beans, not powder"
+        }
+      ]
+    },
+    {
+      "recipe_id": "M01",
+      "category": "Matcha",
+      "page": 4,
+      "arabic_name": "كلاسيك",
+      "english_name": "classic",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ٢٨٠ ملي حليب",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 28og milk",
+      "ingredient_count": 3,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": "EN typo 'browen suger'"
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 280,
+          "unit": "ml",
+          "printed_en": "28og milk",
+          "printed_ar": "٢٨٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        }
+      ]
+    },
+    {
+      "recipe_id": "M02",
+      "category": "Matcha",
+      "page": 4,
+      "arabic_name": "كلاسيك",
+      "english_name": "classic",
+      "variant": "cold",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ١٨٠ جرام ثلج – ١٥٠ ملي حليب",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 18og ice - 15og milk",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": "EN typo 'browen suger'"
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 180,
+          "unit": "g",
+          "printed_en": "18og ice",
+          "printed_ar": "١٨٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "milk",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15og milk",
+          "printed_ar": "١٥٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        }
+      ]
+    },
+    {
+      "recipe_id": "M03",
+      "category": "Matcha",
+      "page": 4,
+      "arabic_name": "وايت شوكليت",
+      "english_name": "white chocolate",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ٣٣٠ ملي حليب – ٣٠ جرام صوص وايت شوكليت",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 33og milk - 3og white chocolate sauce",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 330,
+          "unit": "ml",
+          "printed_en": "33og milk",
+          "printed_ar": "٣٣٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "white chocolate sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og white chocolate sauce",
+          "printed_ar": "٣٠ جرام صوص وايت شوكليت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M04",
+      "category": "Matcha",
+      "page": 4,
+      "arabic_name": "وايت شوكليت",
+      "english_name": "white chocolate",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ١٥٠ مليي حليب – ٣٠ جرام صوص وايت شوكليت – ١٨٠ جرام ثلج",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 15Og milk - 3og white chocolate sauce - 18og ice",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15Og milk",
+          "printed_ar": "١٥٠ مليي حليب",
+          "note": "EN prints g; AR typo for ml"
+        },
+        {
+          "line": 4,
+          "name_en": "white chocolate sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og white chocolate sauce",
+          "printed_ar": "٣٠ جرام صوص وايت شوكليت",
+          "note": ""
+        },
+        {
+          "line": 5,
+          "name_en": "ice",
+          "quantity": 180,
+          "unit": "g",
+          "printed_en": "18og ice",
+          "printed_ar": "١٨٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M05",
+      "category": "Matcha",
+      "page": 4,
+      "arabic_name": "وايت شوكليت",
+      "english_name": "white chocolate",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ٢٠٠ جرام ثلج – ١٠٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٣٠ جرام صوص وايت شوكليت",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 2oog ice - 1oog milk - 3og frappe - 3og white chocolate sauce",
+      "ingredient_count": 6,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "milk",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog milk",
+          "printed_ar": "١٠٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 5,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 6,
+          "name_en": "white chocolate sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og white chocolate sauce",
+          "printed_ar": "٣٠ جرام صوص وايت شوكليت",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M06",
+      "category": "Matcha",
+      "page": 4,
+      "arabic_name": "باتر سكوتش",
+      "english_name": "butterscotch",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ٣٣٠ ملي حليب – ٣٠ صوص باتر سكوتش",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 33og milk - 3og butterscotch sauce",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 330,
+          "unit": "ml",
+          "printed_en": "33og milk",
+          "printed_ar": "٣٣٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "butterscotch sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og butterscotch sauce",
+          "printed_ar": "٣٠ صوص باتر سكوتش",
+          "note": "AR omits the gram unit after 30"
+        }
+      ]
+    },
+    {
+      "recipe_id": "M07",
+      "category": "Matcha",
+      "page": 4,
+      "arabic_name": "باتر سكوتش",
+      "english_name": "butterscotch",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ١٥٠ ملي حليب – ٣٠ جرام صوص باتر سكوتش – ١٨٠ جرام ثلج",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 15og milk - 3og butterscotch sauce - 18og ice",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15og milk",
+          "printed_ar": "١٥٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "butterscotch sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og butterscotch sauce",
+          "printed_ar": "٣٠ جرام صوص باتر سكوتش",
+          "note": ""
+        },
+        {
+          "line": 5,
+          "name_en": "ice",
+          "quantity": 180,
+          "unit": "g",
+          "printed_en": "18og ice",
+          "printed_ar": "١٨٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M08",
+      "category": "Matcha",
+      "page": 5,
+      "arabic_name": "باتر سكوتش",
+      "english_name": "butterscotch",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ٢٠٠ جرام ثلج – ١٠٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٣٠ جرام صوص باتر سكوتش",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 2oog ice - 1oog milk - 3og frappe - 3og butterscotch sauce",
+      "ingredient_count": 6,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "milk",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog milk",
+          "printed_ar": "١٠٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 5,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 6,
+          "name_en": "butterscotch sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og butterscotch sauce",
+          "printed_ar": "٣٠ جرام صوص باتر سكوتش",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M09",
+      "category": "Matcha",
+      "page": 5,
+      "arabic_name": "سولتد كراميل",
+      "english_name": "salted caramel",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ٣٣٠ ملي حليب – ٢٠ جرام سيرب سولتد كراميل",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 33og milk - 2og salted caramel syrup",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 330,
+          "unit": "ml",
+          "printed_en": "33og milk",
+          "printed_ar": "٣٣٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "salted caramel syrup",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og salted caramel syrup",
+          "printed_ar": "٢٠ جرام سيرب سولتد كراميل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M10",
+      "category": "Matcha",
+      "page": 5,
+      "arabic_name": "سولتد كراميل",
+      "english_name": "salted caramel",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ١٥٠ ملي حليب – ٢٠ جرام سيرب سولتد كراميل - ١٨٠ جرام ثلج",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 15og milk -2og salted caramel syrup - 18og ice",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15og milk",
+          "printed_ar": "١٥٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "salted caramel syrup",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og salted caramel syrup",
+          "printed_ar": "٢٠ جرام سيرب سولتد كراميل",
+          "note": ""
+        },
+        {
+          "line": 5,
+          "name_en": "ice",
+          "quantity": 180,
+          "unit": "g",
+          "printed_en": "18og ice",
+          "printed_ar": "١٨٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M11",
+      "category": "Matcha",
+      "page": 5,
+      "arabic_name": "سولتد كراميل",
+      "english_name": "salted caramel",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ٢٠٠ جرام ثلج – ١٠٠ ملي حليب – ٣٠ جرام بودر فرابيه - ٢٠ جرام سيرب سولتد كراميل",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 2oog ice - 1oog milk - 3og frappe - 2og salted caramel syrup",
+      "ingredient_count": 6,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "milk",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog milk",
+          "printed_ar": "١٠٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 5,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 6,
+          "name_en": "salted caramel syrup",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og salted caramel syrup",
+          "printed_ar": "٢٠ جرام سيرب سولتد كراميل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M12",
+      "category": "Matcha",
+      "page": 5,
+      "arabic_name": "برالين بيكان",
+      "english_name": "pecan praline",
+      "variant": "hot",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ٣٣٠ ملي حليب – ٢٠ جرام سيرب برالين بيكان",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 33og milk - 2og pecan praline syrup",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 330,
+          "unit": "ml",
+          "printed_en": "33og milk",
+          "printed_ar": "٣٣٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "pecan praline syrup",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og pecan praline syrup",
+          "printed_ar": "٢٠ جرام سيرب برالين بيكان",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M13",
+      "category": "Matcha",
+      "page": 5,
+      "arabic_name": "برالين بيكان",
+      "english_name": "pecan praline",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ١٥٠ ملي حليب - ٢٠ جرام سيرب برالين بيكان – ١٨٠ جرام ثلج",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 15og milk - 2og pecan praline syrup - 18og ice",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "milk",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15og milk",
+          "printed_ar": "١٥٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 4,
+          "name_en": "pecan praline syrup",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og pecan praline syrup",
+          "printed_ar": "٢٠ جرام سيرب برالين بيكان",
+          "note": ""
+        },
+        {
+          "line": 5,
+          "name_en": "ice",
+          "quantity": 180,
+          "unit": "g",
+          "printed_en": "18og ice",
+          "printed_ar": "١٨٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M14",
+      "category": "Matcha",
+      "page": 5,
+      "arabic_name": "برالين بيكان",
+      "english_name": "pecan praline",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ٢٠٠ جرام ثلج – ١٠٠ ملي حليب – ٣٠ جرام بودر فرابيه - ٢٠ جرام سيرب برالين بيكان",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 2oog ice - 1oog milk - 3og frappe - 2og pecan praline syrup",
+      "ingredient_count": 6,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "milk",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog milk",
+          "printed_ar": "١٠٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 5,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 6,
+          "name_en": "pecan praline syrup",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og pecan praline syrup",
+          "printed_ar": "٢٠ جرام سيرب برالين بيكان",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M15",
+      "category": "Matcha",
+      "page": 6,
+      "arabic_name": "مانجو",
+      "english_name": "mango",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ٢٠٠ جرام ثلج – ١٢٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٦٠ جرام صوص مانجو",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 2oog ice - 12og milk - 3og frappe - 6Og mango sauce",
+      "ingredient_count": 6,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "milk",
+          "quantity": 120,
+          "unit": "ml",
+          "printed_en": "12og milk",
+          "printed_ar": "١٢٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 5,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 6,
+          "name_en": "mango sauce",
+          "quantity": 60,
+          "unit": "g",
+          "printed_en": "6Og mango sauce",
+          "printed_ar": "٦٠ جرام صوص مانجو",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M16",
+      "category": "Matcha",
+      "page": 6,
+      "arabic_name": "فراولة",
+      "english_name": "strawberry",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ٢٠٠ جرام ثلج – ١٢٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٦٠ جرام صوص فراولة",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 2oog ice - 12og milk - 3og frappe - 6Og strawberry sauce",
+      "ingredient_count": 6,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "milk",
+          "quantity": 120,
+          "unit": "ml",
+          "printed_en": "12og milk",
+          "printed_ar": "١٢٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 5,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 6,
+          "name_en": "strawberry sauce",
+          "quantity": 60,
+          "unit": "g",
+          "printed_en": "6Og strawberry sauce",
+          "printed_ar": "٦٠ جرام صوص فراولة",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "M17",
+      "category": "Matcha",
+      "page": 6,
+      "arabic_name": "ميكس بيري",
+      "english_name": "mix berry",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٣ جرام ماتشا – ٢٠ جرام سكر بني – ٢٠٠ جرام ثلج – ١٢٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٦٠ جرام صوص بلوبيري",
+      "ingredient_string_en": "3g matcha - 2og browen suger - 2oog ice - 12og milk - 3og frappe - 6Og mix berry sauce",
+      "ingredient_count": 6,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "matcha",
+          "quantity": 3,
+          "unit": "g",
+          "printed_en": "3g matcha",
+          "printed_ar": "٣ جرام ماتشا",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "brown sugar",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og browen suger",
+          "printed_ar": "٢٠ جرام سكر بني",
+          "note": ""
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "milk",
+          "quantity": 120,
+          "unit": "ml",
+          "printed_en": "12og milk",
+          "printed_ar": "١٢٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 5,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 6,
+          "name_en": "mix berry sauce",
+          "quantity": 60,
+          "unit": "g",
+          "printed_en": "6Og mix berry sauce",
+          "printed_ar": "٦٠ جرام صوص بلوبيري",
+          "note": "AR says blueberry sauce"
+        }
+      ]
+    },
+    {
+      "recipe_id": "F01",
+      "category": "Frappe non coffee",
+      "page": 6,
+      "arabic_name": "فانيليا",
+      "english_name": "vanilla",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٢٠٠ جرام ثلج – ١٢٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٤٠ ملي سيرب فانيليا",
+      "ingredient_string_en": "2oog ice - 12og milk - 3og frappe - 4og cremy vanilla sauce",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 120,
+          "unit": "ml",
+          "printed_en": "12og milk",
+          "printed_ar": "١٢٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "cremy vanilla sauce",
+          "quantity": 40,
+          "unit": "g",
+          "printed_en": "4og cremy vanilla sauce",
+          "printed_ar": "٤٠ ملي سيرب فانيليا",
+          "note": "EN typo 'cremy'; AR prints ml and says syrup"
+        }
+      ]
+    },
+    {
+      "recipe_id": "F02",
+      "category": "Frappe non coffee",
+      "page": 6,
+      "arabic_name": "كراميل",
+      "english_name": "caramel",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٢٠٠ جرام ثلج – ١٢٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٤٠ جرام صوص فراولة",
+      "ingredient_string_en": "2oog ice - 12og milk - 3og frappe - 4og caramel sauce",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 120,
+          "unit": "ml",
+          "printed_en": "12og milk",
+          "printed_ar": "١٢٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "caramel sauce",
+          "quantity": 40,
+          "unit": "g",
+          "printed_en": "4og caramel sauce",
+          "printed_ar": "٤٠ جرام صوص فراولة",
+          "note": "AR says strawberry sauce"
+        }
+      ]
+    },
+    {
+      "recipe_id": "F03",
+      "category": "Frappe non coffee",
+      "page": 6,
+      "arabic_name": "شيكولاته",
+      "english_name": "chocolate",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٢٠٠ جرام ثلج – ١٢٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٤٠ جرام صوص شيكولاته",
+      "ingredient_string_en": "2oog ice - 12og milk - 3og frappe - 4og chocolate sauce",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 120,
+          "unit": "ml",
+          "printed_en": "12og milk",
+          "printed_ar": "١٢٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "chocolate sauce",
+          "quantity": 40,
+          "unit": "g",
+          "printed_en": "4og chocolate sauce",
+          "printed_ar": "٤٠ جرام صوص شيكولاته",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "F04",
+      "category": "Frappe non coffee",
+      "page": 6,
+      "arabic_name": "مانجو",
+      "english_name": "mango",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٢٠٠ جرام ثلج – ١٢٠ ملي حليب – ٣٠ جرام بودر فرابيه ٦٠- جرام صوص مانجو",
+      "ingredient_string_en": "2oog ice - 12og milk - 3og frappe - 6og mango sauce",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 120,
+          "unit": "ml",
+          "printed_en": "12og milk",
+          "printed_ar": "١٢٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه ٦٠",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "mango sauce",
+          "quantity": 60,
+          "unit": "g",
+          "printed_en": "6og mango sauce",
+          "printed_ar": "جرام صوص مانجو",
+          "note": "AR places the dash before"
+        }
+      ]
+    },
+    {
+      "recipe_id": "F05",
+      "category": "Frappe non coffee",
+      "page": 6,
+      "arabic_name": "سولتد مانجو",
+      "english_name": "salted mango",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٢٠٠ جرام ثلج – ١٢٠ ملي حليب – ٣٠ جرام بودر فرابيه ٦٠ - جرام صوص مانجو ١٠ - جرام سيرب سولتد كراميل",
+      "ingredient_string_en": "2oog ice - 12og milk - 3og frappe - 6Og mango sauce - 1og salted caramel syrup",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 120,
+          "unit": "ml",
+          "printed_en": "12og milk",
+          "printed_ar": "١٢٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه ٦٠",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "mango sauce",
+          "quantity": 60,
+          "unit": "g",
+          "printed_en": "6Og mango sauce",
+          "printed_ar": "جرام صوص مانجو ١٠",
+          "note": ""
+        },
+        {
+          "line": 5,
+          "name_en": "salted caramel syrup",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og salted caramel syrup",
+          "printed_ar": "جرام سيرب سولتد كراميل",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "F06",
+      "category": "Frappe non coffee",
+      "page": 7,
+      "arabic_name": "بلوبيري",
+      "english_name": "blueberry",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٢٠٠ جرام ثلج – ١٢٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٦٠ جرام صوص بلوبيري",
+      "ingredient_string_en": "2oog ice - 12og milk - 3og frappe - 6og blueberry sauce",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 120,
+          "unit": "ml",
+          "printed_en": "12og milk",
+          "printed_ar": "١٢٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "blueberry sauce",
+          "quantity": 60,
+          "unit": "g",
+          "printed_en": "6og blueberry sauce",
+          "printed_ar": "٦٠ جرام صوص بلوبيري",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "F07",
+      "category": "Frappe non coffee",
+      "page": 7,
+      "arabic_name": "وايت تارو",
+      "english_name": "taro white",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٢٠٠ جرام ثلج – ١٢٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٤٠ جرام صوص باتر سكوتش ٢٠ جرام تارو",
+      "ingredient_string_en": "2oog ice - 12og milk - 3og frappe - 4og butterscotch sauce - 2og taro",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 120,
+          "unit": "ml",
+          "printed_en": "12og milk",
+          "printed_ar": "١٢٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "butterscotch sauce",
+          "quantity": 40,
+          "unit": "g",
+          "printed_en": "4og butterscotch sauce",
+          "printed_ar": "٤٠ جرام صوص باتر سكوتش",
+          "note": "check: taro drink uses butterscotch sauce"
+        },
+        {
+          "line": 5,
+          "name_en": "taro",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og taro",
+          "printed_ar": "٢٠ جرام تارو",
+          "note": "EN word order is 'taro white', AR is white taro"
+        }
+      ]
+    },
+    {
+      "recipe_id": "F08",
+      "category": "Frappe non coffee",
+      "page": 7,
+      "arabic_name": "فراولة",
+      "english_name": "strawberry",
+      "variant": "blend",
+      "boba_topping": "",
+      "ingredient_string_ar": "٢٠٠ جرام ثلج – ١٢٠ ملي حليب – ٣٠ جرام بودر فرابيه – ٦٠ جرام صوص فراولة",
+      "ingredient_string_en": "2oog ice - 12og milk - 3og frappe - 6Oog strawberry sauce",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "milk",
+          "quantity": 120,
+          "unit": "ml",
+          "printed_en": "12og milk",
+          "printed_ar": "١٢٠ ملي حليب",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "frappe",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og frappe",
+          "printed_ar": "٣٠ جرام بودر فرابيه",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "strawberry sauce",
+          "quantity": 60,
+          "unit": "g",
+          "printed_en": "6Oog strawberry sauce",
+          "printed_ar": "٦٠ جرام صوص فراولة",
+          "note": "EN prints 6Oog"
+        }
+      ]
+    },
+    {
+      "recipe_id": "T01",
+      "category": "Ice tea",
+      "page": 7,
+      "arabic_name": "مانجو باشن",
+      "english_name": "mango passion",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٠ جرام شاي جاسمين – ١٠٠ ملي مياه – ٦٠ جرام صوص مانجو – ٢٠ جرام صوص باشن – ٢٠٠ جرام ثلج",
+      "ingredient_string_en": "1og gasmen tea - 1oog water - 6og mango sauce - 2og passion sauce - 2oog ice",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "gasmen tea",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og gasmen tea",
+          "printed_ar": "١٠ جرام شاي جاسمين",
+          "note": "EN 'gasmen' = jasmine tea"
+        },
+        {
+          "line": 2,
+          "name_en": "water",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog water",
+          "printed_ar": "١٠٠ ملي مياه",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "mango sauce",
+          "quantity": 60,
+          "unit": "g",
+          "printed_en": "6og mango sauce",
+          "printed_ar": "٦٠ جرام صوص مانجو",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "passion sauce",
+          "quantity": 20,
+          "unit": "g",
+          "printed_en": "2og passion sauce",
+          "printed_ar": "٢٠ جرام صوص باشن",
+          "note": ""
+        },
+        {
+          "line": 5,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "T02",
+      "category": "Ice tea",
+      "page": 7,
+      "arabic_name": "خوخ",
+      "english_name": "peach",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "٤٥ جرام سيرب شاي خوخ – ١٥٠ ملي مياه – ٢٠٠ جرام ثلج",
+      "ingredient_string_en": "45g peach tea syrup - 15og water - 2oog ice",
+      "ingredient_count": 3,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "peach tea syrup",
+          "quantity": 45,
+          "unit": "g",
+          "printed_en": "45g peach tea syrup",
+          "printed_ar": "٤٥ جرام سيرب شاي خوخ",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "water",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15og water",
+          "printed_ar": "١٥٠ ملي مياه",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "T03",
+      "category": "Ice tea",
+      "page": 7,
+      "arabic_name": "ليمون",
+      "english_name": "lemon",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "٤٥ جرام سيرب شاي ليمون – ١٥٠ ملي مياه – ٢٠٠ جرام ثلج",
+      "ingredient_string_en": "45g lemon tea syrup - 15og water - 2oog ice",
+      "ingredient_count": 3,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "lemon tea syrup",
+          "quantity": 45,
+          "unit": "g",
+          "printed_en": "45g lemon tea syrup",
+          "printed_ar": "٤٥ جرام سيرب شاي ليمون",
+          "note": ""
+        },
+        {
+          "line": 2,
+          "name_en": "water",
+          "quantity": 150,
+          "unit": "ml",
+          "printed_en": "15og water",
+          "printed_ar": "١٥٠ ملي مياه",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "T04",
+      "category": "Ice tea",
+      "page": 7,
+      "arabic_name": "راس بيري",
+      "english_name": "raspberry",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٠ جرام شاي جاسمين – ١٠٠ ملي مياه – ٤٠ جرام سيرب راس بيري – ٢٠٠ جرام ثلج",
+      "ingredient_string_en": "1og gasmen tea - 1oog water - 4og raspberry syrup - 2oog ice",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "gasmen tea",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og gasmen tea",
+          "printed_ar": "١٠ جرام شاي جاسمين",
+          "note": "EN 'gasmen' = jasmine"
+        },
+        {
+          "line": 2,
+          "name_en": "water",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog water",
+          "printed_ar": "١٠٠ ملي مياه",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "raspberry syrup",
+          "quantity": 40,
+          "unit": "g",
+          "printed_en": "4og raspberry syrup",
+          "printed_ar": "٤٠ جرام سيرب راس بيري",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "T05",
+      "category": "Ice tea",
+      "page": 7,
+      "arabic_name": "فراولة",
+      "english_name": "strawberry",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٠ جرام شاي جاسمين – ١٠٠ ملي مياه – ٦٠ جرام صوص فراولة – ٢٠٠ جرام ثلج",
+      "ingredient_string_en": "1og gasmen tea - 1oog water - 6og strawberry SAUCE - 2oog ice",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "gasmen tea",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og gasmen tea",
+          "printed_ar": "١٠ جرام شاي جاسمين",
+          "note": "EN 'gasmen' = jasmine"
+        },
+        {
+          "line": 2,
+          "name_en": "water",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog water",
+          "printed_ar": "١٠٠ ملي مياه",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "strawberry sauce",
+          "quantity": 60,
+          "unit": "g",
+          "printed_en": "6og strawberry SAUCE",
+          "printed_ar": "٦٠ جرام صوص فراولة",
+          "note": "EN prints SAUCE in caps"
+        },
+        {
+          "line": 4,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "recipe_id": "T06",
+      "category": "Ice tea",
+      "page": 7,
+      "arabic_name": "تروبيكال",
+      "english_name": "tropical",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٠ جرام شاي جاسمين – ١٠٠ ملي مياه – ٤٠ جرام صوص مانجو – ١٠ ملي سيرب باشن – ٢٠٠ جرام ثلج – ٣٠ جرام صوص بلوبيري",
+      "ingredient_string_en": "1og gasmen tea - 1oog water - 4og mango sauce -1og passion syrup - 2oog ice - 3og bluberry sauce",
+      "ingredient_count": 6,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "gasmen tea",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og gasmen tea",
+          "printed_ar": "١٠ جرام شاي جاسمين",
+          "note": "EN 'gasmen' = jasmine"
+        },
+        {
+          "line": 2,
+          "name_en": "water",
+          "quantity": 100,
+          "unit": "ml",
+          "printed_en": "1oog water",
+          "printed_ar": "١٠٠ ملي مياه",
+          "note": "EN prints g; AR says ml"
+        },
+        {
+          "line": 3,
+          "name_en": "mango sauce",
+          "quantity": 40,
+          "unit": "g",
+          "printed_en": "4og mango sauce",
+          "printed_ar": "٤٠ جرام صوص مانجو",
+          "note": ""
+        },
+        {
+          "line": 4,
+          "name_en": "passion syrup",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og passion syrup",
+          "printed_ar": "١٠ ملي سيرب باشن",
+          "note": "AR prints ml for this syrup"
+        },
+        {
+          "line": 5,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ثلج",
+          "note": ""
+        },
+        {
+          "line": 6,
+          "name_en": "bluberry sauce",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og bluberry sauce",
+          "printed_ar": "٣٠ جرام صوص بلوبيري",
+          "note": "EN typo 'bluberry'"
+        }
+      ]
+    },
+    {
+      "recipe_id": "J01",
+      "category": "Mojito",
+      "page": 8,
+      "arabic_name": "كلاسيك",
+      "english_name": "classic",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "٤٠ ملي سيرب نعناع كوبي – ٢٠٠ جرام ايس – ٤٠٠ ملي 7up",
+      "ingredient_string_en": "4og menta cubano syrup - 2oog ice - 4oog 7up",
+      "ingredient_count": 3,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "menta cubano syrup",
+          "quantity": 40,
+          "unit": "g",
+          "printed_en": "4og menta cubano syrup",
+          "printed_ar": "٤٠ ملي سيرب نعناع كوبي",
+          "note": "AR prints ml"
+        },
+        {
+          "line": 2,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ايس",
+          "note": "AR writes the word for ice in English letters"
+        },
+        {
+          "line": 3,
+          "name_en": "7up",
+          "quantity": 400,
+          "unit": "g",
+          "printed_en": "4oog 7up",
+          "printed_ar": "٤٠٠ ملي 7up",
+          "note": "AR prints ml; EN prints g"
+        }
+      ]
+    },
+    {
+      "recipe_id": "J02",
+      "category": "Mojito",
+      "page": 8,
+      "arabic_name": "بلو اوشن",
+      "english_name": "blue ocean",
+      "variant": "ice",
+      "boba_topping": "",
+      "ingredient_string_ar": "١٠ ملي سيرب نعناع كوبي – ٣٠ ملي سيرب بلو اوشن – ٢٠٠ جرام ايس – ٤٠٠ ملي 7up",
+      "ingredient_string_en": "1og menta cubano syrup - 3og blue ocean syrup - 2oog ice - 4oog 7up",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "menta cubano syrup",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og menta cubano syrup",
+          "printed_ar": "١٠ ملي سيرب نعناع كوبي",
+          "note": "AR prints ml"
+        },
+        {
+          "line": 2,
+          "name_en": "blue ocean syrup",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og blue ocean syrup",
+          "printed_ar": "٣٠ ملي سيرب بلو اوشن",
+          "note": "AR prints ml"
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ايس",
+          "note": "AR prints"
+        },
+        {
+          "line": 4,
+          "name_en": "7up",
+          "quantity": 400,
+          "unit": "g",
+          "printed_en": "4oog 7up",
+          "printed_ar": "٤٠٠ ملي 7up",
+          "note": "AR prints ml; EN prints g"
+        }
+      ]
+    },
+    {
+      "recipe_id": "J03",
+      "category": "Mojito",
+      "page": 8,
+      "arabic_name": "مانجو باشن",
+      "english_name": "mango passion",
+      "variant": "ice",
+      "boba_topping": "15g mango -15g passion",
+      "ingredient_string_ar": "١٠ ملي سيرب نعناع كوبي - ١٥ ملي سيرب مانجو – ١٥ ملي سيرب باشن – ٢٠٠ جرام ايس – ٤٠٠ ملي 7up",
+      "ingredient_string_en": "1og menta cubano syrup -15g mango syrup -15g passion syrup - 2oog ice - 4oog 7up",
+      "ingredient_count": 5,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "menta cubano syrup",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og menta cubano syrup",
+          "printed_ar": "١٠ ملي سيرب نعناع كوبي",
+          "note": "AR prints ml"
+        },
+        {
+          "line": 2,
+          "name_en": "mango syrup",
+          "quantity": 15,
+          "unit": "g",
+          "printed_en": "15g mango syrup",
+          "printed_ar": "١٥ ملي سيرب مانجو",
+          "note": "AR prints ml"
+        },
+        {
+          "line": 3,
+          "name_en": "passion syrup",
+          "quantity": 15,
+          "unit": "g",
+          "printed_en": "15g passion syrup",
+          "printed_ar": "١٥ ملي سيرب باشن",
+          "note": "AR prints ml"
+        },
+        {
+          "line": 4,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ايس",
+          "note": "AR prints"
+        },
+        {
+          "line": 5,
+          "name_en": "7up",
+          "quantity": 400,
+          "unit": "g",
+          "printed_en": "4oog 7up",
+          "printed_ar": "٤٠٠ ملي 7up",
+          "note": "AR prints ml; EN prints g"
+        }
+      ]
+    },
+    {
+      "recipe_id": "J04",
+      "category": "Mojito",
+      "page": 8,
+      "arabic_name": "سوبر بيري",
+      "english_name": "super berry",
+      "variant": "ice",
+      "boba_topping": "3og bluberry",
+      "ingredient_string_ar": "١٠ ملي سيرب نعناع كوبي – ٣٠ ملي سيرب سوبر بيري – ٢٠٠ جرام ايس – ٤٠٠ ملي 7up",
+      "ingredient_string_en": "1og menta cubano syrup - 3og super berry syrup - 2oog ice - 4oog 7up",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "menta cubano syrup",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og menta cubano syrup",
+          "printed_ar": "١٠ ملي سيرب نعناع كوبي",
+          "note": "AR prints ml"
+        },
+        {
+          "line": 2,
+          "name_en": "super berry syrup",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og super berry syrup",
+          "printed_ar": "٣٠ ملي سيرب سوبر بيري",
+          "note": "AR prints ml"
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ايس",
+          "note": "AR prints"
+        },
+        {
+          "line": 4,
+          "name_en": "7up",
+          "quantity": 400,
+          "unit": "g",
+          "printed_en": "4oog 7up",
+          "printed_ar": "٤٠٠ ملي 7up",
+          "note": "AR prints ml; EN prints g"
+        }
+      ]
+    },
+    {
+      "recipe_id": "J05",
+      "category": "Mojito",
+      "page": 8,
+      "arabic_name": "راس بيري",
+      "english_name": "raspberry",
+      "variant": "ice",
+      "boba_topping": "3og strawberry",
+      "ingredient_string_ar": "١٠ ملي سيرب نعناع كوبي – ٣٠ ملي سيرب راس بيري – ٢٠٠ جرام ايس – ٤٠٠ ملي 7up",
+      "ingredient_string_en": "1og menta cubano syrup - 3og raspberry syrup - 2oog ice - 4oog 7up",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "menta cubano syrup",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og menta cubano syrup",
+          "printed_ar": "١٠ ملي سيرب نعناع كوبي",
+          "note": "AR prints ml"
+        },
+        {
+          "line": 2,
+          "name_en": "raspberry syrup",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og raspberry syrup",
+          "printed_ar": "٣٠ ملي سيرب راس بيري",
+          "note": "AR prints ml"
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ايس",
+          "note": "AR prints"
+        },
+        {
+          "line": 4,
+          "name_en": "7up",
+          "quantity": 400,
+          "unit": "g",
+          "printed_en": "4oog 7up",
+          "printed_ar": "٤٠٠ ملي 7up",
+          "note": "AR prints ml; EN prints g"
+        }
+      ]
+    },
+    {
+      "recipe_id": "J06",
+      "category": "Mojito",
+      "page": 8,
+      "arabic_name": "سبايس موخيتو",
+      "english_name": "spice mojito",
+      "variant": "ice",
+      "boba_topping": "3og lychee",
+      "ingredient_string_ar": "١٠ ملي سيرب نعناع كوبي – ٣٠ ملي سيرب شاي كرك – ٢٠٠ جرام ايس – ٢٥٠ ملي ريد بول",
+      "ingredient_string_en": "1og menta cubano syrup - 3og spiced chai syrup - 2oog ice - 25og redbull",
+      "ingredient_count": 4,
+      "ingredients": [
+        {
+          "line": 1,
+          "name_en": "menta cubano syrup",
+          "quantity": 10,
+          "unit": "g",
+          "printed_en": "1og menta cubano syrup",
+          "printed_ar": "١٠ ملي سيرب نعناع كوبي",
+          "note": "AR prints ml"
+        },
+        {
+          "line": 2,
+          "name_en": "spiced chai syrup",
+          "quantity": 30,
+          "unit": "g",
+          "printed_en": "3og spiced chai syrup",
+          "printed_ar": "٣٠ ملي سيرب شاي كرك",
+          "note": "AR prints ml"
+        },
+        {
+          "line": 3,
+          "name_en": "ice",
+          "quantity": 200,
+          "unit": "g",
+          "printed_en": "2oog ice",
+          "printed_ar": "٢٠٠ جرام ايس",
+          "note": "AR prints"
+        },
+        {
+          "line": 4,
+          "name_en": "redbull",
+          "quantity": 250,
+          "unit": "g",
+          "printed_en": "25og redbull",
+          "printed_ar": "٢٥٠ ملي ريد بول",
+          "note": "AR prints ml; EN prints g"
+        }
+      ]
+    }
+  ],
+  "source_issues": [
+    {
+      "n": 1,
+      "type": "Typo",
+      "page": "p.1-8, most English lines",
+      "recipe_ids": "All",
+      "printed": "English quantities print the digit 0 as the letter o or O: 2oog, 1oog, 33og, 3og, 18Og, 15Og, 6Og, 2og, 3Og, 4og, 28og, 12og, 25og.",
+      "arabic_printed": "",
+      "reading": "Reading: every o/O there is a 0. The Arabic lines print the same numbers correctly."
+    },
+    {
+      "n": 2,
+      "type": "Typo",
+      "page": "p.1 C02",
+      "recipe_ids": "C02",
+      "printed": "'2OOg hot water' uses a capital letter O.",
+      "arabic_printed": "",
+      "reading": "Reading: 200 g."
+    },
+    {
+      "n": 3,
+      "type": "Typo",
+      "page": "p.2 C14, C15",
+      "recipe_ids": "C14, C15",
+      "printed": "'1o g caramel syrup' has a space inside the quantity.",
+      "arabic_printed": "",
+      "reading": "Reading: 10 g."
+    },
+    {
+      "n": 4,
+      "type": "Typo",
+      "page": "p.2 C16, C17",
+      "recipe_ids": "C16, C17",
+      "printed": "'cermy vanilla sauce'.",
+      "arabic_printed": "",
+      "reading": "Reading: creamy vanilla sauce."
+    },
+    {
+      "n": 5,
+      "type": "Typo",
+      "page": "p.6 F01",
+      "recipe_ids": "F01",
+      "printed": "'cremy vanilla sauce' - the same word spelled differently from 'cermy' on p.2.",
+      "arabic_printed": "",
+      "reading": "Reading: creamy vanilla sauce. The system needs one spelling."
+    },
+    {
+      "n": 6,
+      "type": "Typo",
+      "page": "p.2 C14, C15",
+      "recipe_ids": "C14, C15",
+      "printed": "'rosted almond syrup', although the recipe is titled roasted caramel.",
+      "arabic_printed": "",
+      "reading": "Reading: roasted almond syrup."
+    },
+    {
+      "n": 7,
+      "type": "Typo",
+      "page": "p.3 C30",
+      "recipe_ids": "C30",
+      "printed": "'turkish coffe powder'.",
+      "arabic_printed": "",
+      "reading": "Reading: turkish coffee powder."
+    },
+    {
+      "n": 8,
+      "type": "Typo",
+      "page": "p.4-6 matcha",
+      "recipe_ids": "M01-M17",
+      "printed": "All 17 matcha lines print '2og browen suger' - both words misspelled the same way every time.",
+      "arabic_printed": "",
+      "reading": "Reading: 20 g brown sugar."
+    },
+    {
+      "n": 9,
+      "type": "Typo",
+      "page": "p.7 ice tea",
+      "recipe_ids": "T01, T04, T05, T06",
+      "printed": "'gasmen tea' where the Arabic says jasmine tea.",
+      "arabic_printed": "شاي جاسمين",
+      "reading": "Reading: jasmine tea."
+    },
+    {
+      "n": 10,
+      "type": "Typo",
+      "page": "p.7 T06",
+      "recipe_ids": "T06",
+      "printed": "'bluberry sauce'.",
+      "arabic_printed": "",
+      "reading": "Reading: blueberry sauce."
+    },
+    {
+      "n": 11,
+      "type": "Typo",
+      "page": "p.2 C18",
+      "recipe_ids": "C18",
+      "printed": "'micciato' where the Arabic name is makkiato.",
+      "arabic_printed": "مكياتو",
+      "reading": "Reading: macchiato."
+    },
+    {
+      "n": 12,
+      "type": "Typo",
+      "page": "p.8 header",
+      "recipe_ids": "J01-J06",
+      "printed": "Mojito header prints 'garnish with 1og mint lives 1og lemon slice'.",
+      "arabic_printed": "",
+      "reading": "Reading: mint leaves."
+    },
+    {
+      "n": 13,
+      "type": "Typo",
+      "page": "p.6 header",
+      "recipe_ids": "F01-F08",
+      "printed": "Section header reads 'Recipes frappe non coffe'.",
+      "arabic_printed": "",
+      "reading": "Reading: frappe non coffee."
+    },
+    {
+      "n": 14,
+      "type": "Unit",
+      "page": "p.1-8 milk and water",
+      "recipe_ids": "most recipes",
+      "printed": "Arabic prints milk and water in millilitres while English prints the same line in g, on 55 lines. Example C04: English '33og milk' against the Arabic 330 ml milk.",
+      "arabic_printed": "٣٣٠ ملي حليب",
+      "reading": "Reading: ml for milk and water, g for ice, powders, sauces and syrups. Each line needs one unit in the system."
+    },
+    {
+      "n": 15,
+      "type": "Unit",
+      "page": "p.2 C17",
+      "recipe_ids": "C17",
+      "printed": "The Arabic unit is 'dram' instead of gram for the 30 g of vanilla syrup; English says 3og.",
+      "arabic_printed": "٣٠ درام سيرب فانيليا",
+      "reading": "Reading: 30 g. 'Dram' is almost certainly a typo for gram."
+    },
+    {
+      "n": 16,
+      "type": "Unit",
+      "page": "p.4 M04",
+      "recipe_ids": "M04",
+      "printed": "Arabic prints 'milii' with a doubled ya instead of 'mili' (ml).",
+      "arabic_printed": "مليي",
+      "reading": "Reading: ml."
+    },
+    {
+      "n": 17,
+      "type": "Unit",
+      "page": "p.4 M06",
+      "recipe_ids": "M06",
+      "printed": "Arabic omits the unit after the number 30; English says 3og.",
+      "arabic_printed": "٣٠ صوص باتر سكوتش",
+      "reading": "Reading: 30 g."
+    },
+    {
+      "n": 18,
+      "type": "Unit",
+      "page": "p.3 C23",
+      "recipe_ids": "C23",
+      "printed": "Arabic prints millilitres for ice where every other iced line uses grams; English says 2oog.",
+      "arabic_printed": "٢٠٠ ملي ثلج",
+      "reading": "Reading: 200 g ice."
+    },
+    {
+      "n": 19,
+      "type": "Unit",
+      "page": "p.3 C28 and p.8",
+      "recipe_ids": "C28, J01-J06",
+      "printed": "Arabic writes the English word for ice in Arabic letters instead of the Arabic word for ice.",
+      "arabic_printed": "ايس",
+      "reading": "Reading: ice, the same ingredient."
+    },
+    {
+      "n": 20,
+      "type": "Unit",
+      "page": "p.8 mojito",
+      "recipe_ids": "J01-J06",
+      "printed": "Arabic prints syrups and 7up in millilitres, English prints g.",
+      "arabic_printed": "",
+      "reading": "Reading: ml for liquids."
+    },
+    {
+      "n": 21,
+      "type": "Unit",
+      "page": "p.8 J01-J06",
+      "recipe_ids": "J01-J06",
+      "printed": "7up is given in ml in Arabic and g in English; carbonated drinks are normally measured in ml.",
+      "arabic_printed": "",
+      "reading": "Reading: ml."
+    },
+    {
+      "n": 22,
+      "type": "Name AR/EN",
+      "page": "p.1 C11-C13",
+      "recipe_ids": "C11, C12, C13",
+      "printed": "Spanish latte: Arabic says condensed milk, English says 'spanish sauce'.",
+      "arabic_printed": "حليب مكثف",
+      "reading": "Reading: one product, most likely a house spanish sauce built on condensed milk. The system should store one name."
+    },
+    {
+      "n": 23,
+      "type": "Name AR/EN",
+      "page": "p.2 C16, C17",
+      "recipe_ids": "C16, C17",
+      "printed": "Caramel macchiato: Arabic says vanilla syrup, English says 'cermy vanilla sauce'.",
+      "arabic_printed": "سيرب فانيليا",
+      "reading": "Reading: vanilla syrup or vanilla sauce, not both."
+    },
+    {
+      "n": 24,
+      "type": "Name AR/EN",
+      "page": "p.6 F01",
+      "recipe_ids": "F01",
+      "printed": "Vanilla frappe: Arabic says vanilla syrup, English says 'cremy vanilla sauce'.",
+      "arabic_printed": "سيرب فانيليا",
+      "reading": "Reading: the same disagreement as the caramel macchiato."
+    },
+    {
+      "n": 25,
+      "type": "Name AR/EN",
+      "page": "p.2 C14, C15",
+      "recipe_ids": "C14, C15",
+      "printed": "Roasted caramel: Arabic says sauce for both the almond and the caramel, English says 'syrup'.",
+      "arabic_printed": "صوص لوز محمص / صوص كراميل",
+      "reading": "Reading: sauce, following the Arabic."
+    },
+    {
+      "n": 26,
+      "type": "Name AR/EN",
+      "page": "p.3 C30",
+      "recipe_ids": "C30",
+      "printed": "Turkish coffee: Arabic says coffee beans, English says 'powder'.",
+      "arabic_printed": "بن قهوة تركي",
+      "reading": "Reading: finely ground turkish coffee. It is one item, but the two lines name different products."
+    },
+    {
+      "n": 27,
+      "type": "Name AR/EN",
+      "page": "p.6 M17",
+      "recipe_ids": "M17",
+      "printed": "Mix berry matcha: the drink is mix berry, but the Arabic ingredient is blueberry sauce while English says 'mix berry sauce'.",
+      "arabic_printed": "صوص بلوبيري",
+      "reading": "Reading: mix berry sauce; the Arabic line looks stale."
+    },
+    {
+      "n": 28,
+      "type": "Name AR/EN",
+      "page": "p.6 F02",
+      "recipe_ids": "F02",
+      "printed": "Caramel frappe: the Arabic ingredient is strawberry sauce, English says 'caramel sauce'.",
+      "arabic_printed": "صوص فراولة",
+      "reading": "Reading: caramel sauce; the Arabic looks copied from the strawberry recipe."
+    },
+    {
+      "n": 29,
+      "type": "Typo",
+      "page": "p.6 F07",
+      "recipe_ids": "F07",
+      "printed": "Arabic runs the last two ingredients together with no separator: 40 g butterscotch sauce then 20 g taro.",
+      "arabic_printed": "٤٠ جرام صوص باتر سكوتش ٢٠ جرام تارو",
+      "reading": "Reading: two lines, 40 g butterscotch sauce and 20 g taro."
+    },
+    {
+      "n": 30,
+      "type": "Name AR/EN",
+      "page": "p.6 F07",
+      "recipe_ids": "F07",
+      "printed": "Taro white: English word order is 'taro white', Arabic is white taro.",
+      "arabic_printed": "وايت تارو",
+      "reading": "Reading: white taro, one name needed."
+    },
+    {
+      "n": 31,
+      "type": "Name AR/EN",
+      "page": "p.3 C29",
+      "recipe_ids": "C29",
+      "printed": "Pistachio blend: the Arabic drops the word for sauce and reads 45 grams pistachio.",
+      "arabic_printed": "٤٥ جرام بستاشيو",
+      "reading": "Reading: 45 g pistachio sauce."
+    },
+    {
+      "n": 32,
+      "type": "Missing component",
+      "page": "p.8 mojito",
+      "recipe_ids": "J01-J06",
+      "printed": "The garnish of 10 g mint leaves and 10 g lemon slice is printed once in the section header, not on any of the six mojito lines.",
+      "arabic_printed": "",
+      "reading": "Reading: every mojito needs 10 g mint leaves and 10 g lemon slice; it should be a line on each recipe."
+    },
+    {
+      "n": 33,
+      "type": "Missing component",
+      "page": "p.8 mojito",
+      "recipe_ids": "J03-J06",
+      "printed": "The boba column holds a topping that appears in no ingredient string: 3og bluberry, 3og strawberry, 3og lychee, and 15g mango -15g passion.",
+      "arabic_printed": "بوبا",
+      "reading": "Reading: boba is a separate component per drink. The unit is unclear (3og reads as 30 g) and the flavours do not match the drinks: super berry carries blueberry boba, raspberry carries strawberry boba."
+    },
+    {
+      "n": 34,
+      "type": "Missing component",
+      "page": "p.3 C20",
+      "recipe_ids": "C20",
+      "printed": "Spiced chai sits in the espresso section but has no espresso in its ingredients.",
+      "arabic_printed": "",
+      "reading": "Reading: either it is a milk-only chai, or an espresso shot is missing."
+    },
+    {
+      "n": 35,
+      "type": "Variant pair",
+      "page": "p.3 C24-C26",
+      "recipe_ids": "C24, C25, C26",
+      "printed": "Butterscotch latte ice uses 100 ml milk and 200 g ice, and its blend uses 180 g ice and 150 ml milk. Every other iced latte (C05, C09, C12, C15, C22, C28) is 150 ml and 180 g, and every other blend is 200 g and 100 ml.",
+      "arabic_printed": "",
+      "reading": "Reading: the ice and milk quantities look swapped between the butterscotch ice and blend rows."
+    },
+    {
+      "n": 36,
+      "type": "Variant pair",
+      "page": "p.2 C17",
+      "recipe_ids": "C17",
+      "printed": "Caramel macchiato ice uses 100 ml milk and 200 g ice, the blend ratio, where its sibling iced lattes use 150 ml and 180 g.",
+      "arabic_printed": "",
+      "reading": "Reading: probably 150 ml milk and 180 g ice."
+    },
+    {
+      "n": 37,
+      "type": "Variant pair",
+      "page": "p.2 C14, C16",
+      "recipe_ids": "C14, C16",
+      "printed": "Roasted caramel and caramel macchiato have hot and ice but no blend, while latte, mocha, spanish latte, salted caramel, butterscotch and pistachio all have three.",
+      "arabic_printed": "",
+      "reading": "Reading: either blends are missing for these two, or they are hot and ice only by design."
+    },
+    {
+      "n": 38,
+      "type": "Variant pair",
+      "page": "p.4-6",
+      "recipe_ids": "M15, M16, M17",
+      "printed": "Matcha fruit blends use 120 ml milk and 60 g sauce where the other matcha blends use 100 ml milk and 20 to 30 g sauce.",
+      "arabic_printed": "",
+      "reading": "Reading: probably deliberate for fruit frappes, but the ratio should be confirmed."
+    },
+    {
+      "n": 39,
+      "type": "Variant pair",
+      "page": "p.6-7",
+      "recipe_ids": "F01-F08",
+      "printed": "Frappe non coffee uses 120 ml milk where the espresso blends use 100 ml.",
+      "arabic_printed": "",
+      "reading": "Reading: deliberate, but worth one constant for the system."
+    },
+    {
+      "n": 40,
+      "type": "Variant pair",
+      "page": "p.7",
+      "recipe_ids": "T01, T04, T05, T06 vs T02, T03",
+      "printed": "Ice tea has two bases: 10 g jasmine tea and 100 ml water for four drinks, 45 g tea syrup and 150 ml water for peach and lemon.",
+      "arabic_printed": "",
+      "reading": "Reading: two methods under one section; the system needs to know which base each drink uses."
+    },
+    {
+      "n": 41,
+      "type": "Variant label",
+      "page": "p.4 M02",
+      "recipe_ids": "M02",
+      "printed": "Matcha classic iced variant is labelled 'cold' while every other iced drink is labelled 'ice'.",
+      "arabic_printed": "",
+      "reading": "Reading: ice."
+    },
+    {
+      "n": 42,
+      "type": "Variant missing",
+      "page": "p.1-3",
+      "recipe_ids": "C01, C07, C18, C19, C20, C30",
+      "printed": "Espresso, flat white, micciato, cappuccino, spiced chai and turkish coffee exist only as hot.",
+      "arabic_printed": "",
+      "reading": "Reading: nothing to fix, but the system should not expect an ice or blend row for them."
+    },
+    {
+      "n": 43,
+      "type": "Layout",
+      "page": "p.1-2",
+      "recipe_ids": "C01-C21",
+      "printed": "The section header 'Recipes' repeats mid-way through the espresso list on page 2, and page 1 carries no category header.",
+      "arabic_printed": "",
+      "reading": "Reading: the espresso list runs continuously from page 1 into page 2; the repeated header is decorative."
+    },
+    {
+      "n": 44,
+      "type": "Missing component",
+      "page": "p.1 C01",
+      "recipe_ids": "C01",
+      "printed": "Espresso: English says 'powder espresso', the Arabic says only espresso, and no water volume is given.",
+      "arabic_printed": "١٨ جرام اسبريسو",
+      "reading": "Reading: 18 g of espresso powder is a dry dose, not a brewed shot. If the shop pulls a shot from a machine, this line should read 18 g ground coffee."
+    }
+  ]
+}
